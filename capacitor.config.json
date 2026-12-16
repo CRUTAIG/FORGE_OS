@@ -1,0 +1,12 @@
+{
+  "appId": "com.triad.forgeos",
+  "appName": "FORGE OS",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  },
+  "ios": {
+    "contentInset": "always"
+  }
+}
